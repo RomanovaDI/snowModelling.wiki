@@ -2,6 +2,7 @@
 In this work, snow transport is modeled using a YADE-OpenFOAM coupling approach.
 
 The following problem scheme is considered:
+![Case scheme](https://github.com/RomanovaDI/snowModelling/blob/master/snowDrift_icoFoamYade/snowdrift.png)
 
 Snow properties are taken from works [2,3]; the wall material is asphalt, the properties of which are taken from work [1].
 
