@@ -10,7 +10,7 @@ https://yade-dem.org/doc/installation.html#
 ## 3. Get the Yade-OpenFOAM solver at : https://github.com/dpkn31/Yade-OpenFOAM-coupling
 `git clone https://github.com/dpkn31/Yade-OpenFOAM-coupling.git`
 Check if your environment is set using your version of OpenFOAM-v6
-`source PATH_TO_OPENFOAM
+`source PATH_TO_OPENFOAM`
 ***
 /openfoam6/etc/bashrc`
 Compile solver using Allwmake script
